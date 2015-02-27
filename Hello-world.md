@@ -32,6 +32,7 @@ This application demonstrite simple client-server architecture.
     }
 
 **Message registrator:**
+
     using ShipCraft.Common.NetworkCore;
     using ShipCraft.Common.NetworkCore.Interfaces;
     
