@@ -1,6 +1,6 @@
 # Routing and Controllers
 
-You can create a message controller with message routing. This method change your point of view for all network application. Say NO for Swith-Case construction, use controllers and routing!
+You can create a message controller with message routing. This method change your point of view for all network application. Say NO for Switch-Case construction, use controllers and routing!
 
     public class ServerChatController : BaseMessageController
     {
