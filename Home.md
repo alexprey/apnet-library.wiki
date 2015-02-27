@@ -5,6 +5,7 @@
 # Futures
 
 * MVC architecture
+* Supported multithreading
 * Message controllers
 * Routing with Attributes
 * Support UDP and TCP protocols
@@ -15,7 +16,7 @@
 
 **Base articles:**
 
-* [Simple network application](https://github.com/alexprey/apnet-library/wiki/Base-Application)
+* [Hello world](https://github.com/alexprey/apnet-library/wiki/Base-Application)
 * [Messages](https://github.com/alexprey/apnet-library/wiki/Messages)
 * [Routing and Message Controllers](https://github.com/alexprey/apnet-library/wiki/Routing-and-Controllers)
 
