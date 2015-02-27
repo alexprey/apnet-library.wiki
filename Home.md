@@ -2,7 +2,7 @@
 
 **apnet-library** - this is library for creating a network applications, for example: multiplayer-games, chats and other network applications.
 
-# Futures
+# Features
 
 * MVC architecture
 * Supported multithreading
